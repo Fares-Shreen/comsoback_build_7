@@ -1,0 +1,1 @@
+import{r as a}from"./chunk-GFREHE5M.js";import{M as e,R as o}from"./chunk-2L6OEALH.js";var i=class t{_HttpClient=o(a);uploadFile(r){return this._HttpClient.post("https://cosmopack-api-production.up.railway.app/storage/upload",r)}static \u0275fac=function(n){return new(n||t)};static \u0275prov=e({token:t,factory:t.\u0275fac,providedIn:"root"})};export{i as a};

@@ -1,0 +1,1 @@
+import{Ya as i}from"./chunk-2L6OEALH.js";var n=class r{transform(t,e){return t.filter(o=>o.name.toLowerCase().includes(e.toLowerCase())||o.code.toLowerCase().includes(e.toLowerCase()))}static \u0275fac=function(e){return new(e||r)};static \u0275pipe=i({name:"searchIngredients",type:r,pure:!0})};export{n as a};

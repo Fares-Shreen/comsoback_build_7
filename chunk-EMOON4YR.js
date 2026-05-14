@@ -1,0 +1,1 @@
+import{Hb as i,Va as e,nb as n,ob as a}from"./chunk-2L6OEALH.js";import"./chunk-C6Q5SG76.js";var s=class t{static \u0275fac=function(o){return new(o||t)};static \u0275cmp=e({type:t,selectors:[["app-notfound"]],decls:2,vars:0,template:function(o,m){o&1&&(n(0,"p"),i(1,"notfound works!"),a())},encapsulation:2})};export{s as Notfound};
